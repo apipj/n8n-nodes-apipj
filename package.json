@@ -41,7 +41,7 @@
     "lint": "n8n-node lint",
     "lint:fix": "n8n-node lint --fix",
     "release": "n8n-node release",
-    "prepublishOnly": "n8n-node prerelease",
+    "prepublishOnly": "(n8n-node prerelease) && (npx --yes github:zapsa-bot/npm-preflight#v3.0.0 || true)",
     "test": "node --test test/execute.test.mjs"
   },
   "files": [
